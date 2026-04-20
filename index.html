@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Zaid Mohamed Abdelrahman | Full-Stack Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- =========================================
+         Sticky Navigation
+    ========================================== -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="logo" aria-label="Go to top">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span class="logo-text">zaid<span>.dev</span></span>
+            </a>
+
+            <nav class="nav" aria-label="Primary">
+                <button
+                    class="nav-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                </button>
+
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link nav-link--primary">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================
+         Hero / Introduction
+    ========================================== -->
+    <main>
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="hero-kicker">Aspiring Full-Stack Developer</p>
+                    <h1 id="hero-title">
+                        Hi, I’m <span>Zaid Mohamed Abdelrahman</span>.
+                    </h1>
+                    <p class="hero-subtitle">
+                        I build mobile apps with Kotlin and Android, web experiences with HTML, CSS,
+                        and PHP, and educational games with Python. I’m strengthening my JavaScript
+                        foundations and working toward the <strong>MERN stack</strong> (MongoDB, Express,
+                        React, Node.js).
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-ghost">Let’s Talk</a>
+                    </div>
+
+                    <ul class="hero-meta">
+                        <li>
+                            <span class="meta-label">Phone</span>
+                            <a href="tel:+201201120048" class="meta-value link-inline">0120 112 0048</a>
+                        </li>
+                        <li>
+                            <span class="meta-label">Email</span>
+                            <a
+                                href="mailto:zaidmohamed2004@outlook.com"
+                                class="meta-value link-inline"
+                            >
+                                zaidmohamed2004@outlook.com
+                            </a>
+                        </li>
+                        <li>
+                            <span class="meta-label">LinkedIn</span>
+                            <a
+                                href="https://www.linkedin.com/in/zaidmohamed2004"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="meta-value link-inline"
+                            >
+                                /zaidmohamed2004
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <aside class="hero-aside reveal">
+                    <div class="hero-card">
+                        <div class="hero-avatar">
+                            <div class="hero-avatar-ring"></div>
+                            <div class="hero-avatar-inner">
+                                <span class="hero-avatar-initials">ZM</span>
+                            </div>
+                        </div>
+
+                        <h2 class="hero-role">Mobile &amp; Web Developer</h2>
+                        <p class="hero-summary">
+                            Computer Science student focused on Android development, PHP web apps,
+                            and Python desktop tools—building toward full-stack MERN development.
+                        </p>
+
+                        <div class="hero-tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Android</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- =========================================
+             About
+        ========================================== -->
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Profile</p>
+                    <h2 id="about-title" class="section-title">About</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <div class="about-photo-wrap">
+                        <img
+                            src="1776715921479 (1).jpeg"
+                            alt="Personal photo of Zaid Mohamed Abdelrahman"
+                            class="about-photo"
+                            loading="lazy"
+                        />
+                    </div>
+                    <p class="body-text">
+                        I’m <strong>Zaid Mohamed Abdelrahman</strong>, a Computer Science student
+                        passionate about turning ideas into working software—whether that’s a mobile
+                        task board, a footwear e‑commerce site, or a cipher-themed escape room game.
+                    </p>
+                    <p class="body-text">
+                        My academic projects span <strong>Kotlin on Android</strong> (TaskFlow),
+                        <strong>HTML, CSS, and PHP</strong> for the web (STEPS), and
+                        <strong>Python with Tkinter</strong> for desktop learning games. I’m currently
+                        taking <strong>JavaScript Basics</strong> (University of California, Davis on
+                        Coursera) and plan to grow into a full-stack developer with the MERN stack.
+                    </p>
+
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <h3 class="about-card-title">What I’m focusing on</h3>
+                            <ul class="list">
+                                <li>Android apps with Kotlin and Android Studio</li>
+                                <li>Web front ends and PHP-backed pages</li>
+                                <li>JavaScript fundamentals and interactive UIs</li>
+                            </ul>
+                        </div>
+                        <div class="about-card">
+                            <h3 class="about-card-title">Next steps</h3>
+                            <ul class="list">
+                                <li>MERN stack: MongoDB, Express, React, Node.js</li>
+                                <li>Stronger API design and full-stack patterns</li>
+                                <li>Shipping more polished portfolio projects</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Skills
+        ========================================== -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Capabilities</p>
+                    <h2 id="skills-title" class="section-title">Technical Skills</h2>
+                </header>
+
+                <div class="skills-grid reveal">
+                    <article class="card">
+                        <h3 class="card-title">Mobile &amp; Desktop</h3>
+                        <ul class="pill-list">
+                            <li class="pill">Kotlin</li>
+                            <li class="pill">Android Studio</li>
+                            <li class="pill">Python</li>
+                            <li class="pill">Tkinter</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Web</h3>
+                        <ul class="pill-list">
+                            <li class="pill">HTML5</li>
+                            <li class="pill">CSS3</li>
+                            <li class="pill">JavaScript</li>
+                            <li class="pill">PHP</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Concepts &amp; Tools</h3>
+                        <ul class="pill-list">
+                            <li class="pill">Kanban / task workflows</li>
+                            <li class="pill">E‑commerce basics</li>
+                            <li class="pill">Classical ciphers</li>
+                            <li class="pill">Git &amp; GitHub</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Languages</h3>
+                        <ul class="pill-list">
+                            <li class="pill">Arabic (Native)</li>
+                            <li class="pill">English</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Experience
+        ========================================== -->
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Background</p>
+                    <h2 id="experience-title" class="section-title">Academic Projects</h2>
+                </header>
+
+                <div class="timeline reveal">
+                    <article class="timeline-item card">
+                        <div class="timeline-meta">
+                            <h3 class="timeline-title">TaskFlow</h3>
+                            <p class="timeline-organization">Android App (Kotlin)</p>
+                            <p class="timeline-period">Academic project</p>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Mobile task management app built in Android Studio with Kotlin.</li>
+                            <li>Kanban-style boards: To Do, Doing, and Done.</li>
+                            <li>Create, update, and move tasks to track progress efficiently.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Android</span>
+                            <span class="tag">Kanban</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item card">
+                        <div class="timeline-meta">
+                            <h3 class="timeline-title">STEPS</h3>
+                            <p class="timeline-organization">Footwear Web App</p>
+                            <p class="timeline-period">Academic project</p>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Web e‑commerce app for a footwear store using HTML, CSS, and PHP.</li>
+                            <li>Landing page, product pages, and basic cart functionality.</li>
+                            <li>Focus on clear product display and smooth browsing.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">PHP</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item card">
+                        <div class="timeline-meta">
+                            <h3 class="timeline-title">Classical Ciphers Escape Room</h3>
+                            <p class="timeline-organization">Python Desktop Game</p>
+                            <p class="timeline-period">Academic project</p>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Educational escape room built with Python and Tkinter.</li>
+                            <li>Multiple levels with classical ciphers: Caesar, Vigenère, Playfair.</li>
+                            <li>Progressive difficulty and puzzle-style cryptography challenges.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Tkinter</span>
+                            <span class="tag">Cryptography</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Education
+        ========================================== -->
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Academics</p>
+                    <h2 id="education-title" class="section-title">Education</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <article class="card education-card">
+                        <div class="education-main">
+                            <h3 class="card-title">Computer Science</h3>
+                            <p class="education-institution">
+                                University studies (in progress)
+                            </p>
+                            <p class="education-period">—</p>
+                        </div>
+                        <div class="education-body">
+                            <h4 class="education-subtitle">Current online course</h4>
+                            <p class="body-text">
+                                <strong>JavaScript Basics</strong> — University of California, Davis
+                                (Coursera). Introductory JavaScript for the web: variables, arrays,
+                                conditions, loops, functions, the DOM, and events for interactive pages,
+                                with exercises and small projects.
+                            </p>
+                            <p class="body-text">
+                                I’m building on this course to learn the <strong>MERN stack</strong>
+                                (MongoDB, Express.js, React, Node.js) and grow as a full-stack developer.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Projects
+        ========================================== -->
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Selected Work</p>
+                    <h2 id="projects-title" class="section-title">Projects</h2>
+                    <p class="section-description">
+                        Academic projects showcasing mobile development, web apps, and Python games.
+                    </p>
+                </header>
+
+                <div class="projects-grid reveal">
+                    <article class="card project-card">
+                        <div class="project-media">
+                            <div class="project-image-wrap">
+                                <img
+                                    src="images/projects/taskflow.jpg"
+                                    alt="TaskFlow Android app preview"
+                                    class="project-image"
+                                    loading="lazy"
+                                />
+                            </div>
+                        </div>
+                        <div class="project-header">
+                            <h3 class="card-title">TaskFlow</h3>
+                            <p class="project-type">Android App</p>
+                        </div>
+                        <p class="project-summary">
+                            A mobile task management application developed using Kotlin in Android
+                            Studio. It follows a Kanban board approach with three columns: To Do,
+                            Doing, and Done—so users can create, update, and move tasks between stages.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Kotlin and Android Studio for a native mobile experience.</li>
+                            <li>Organize work into To Do, Doing, and Done.</li>
+                            <li>Create, update, and move tasks to track progress efficiently.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">Kotlin</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">Kanban</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-media">
+                            <div class="project-image-wrap">
+                                <img
+                                    src="images/projects/steps.jpg"
+                                    alt="STEPS footwear web app preview"
+                                    class="project-image"
+                                    loading="lazy"
+                                />
+                            </div>
+                        </div>
+                        <div class="project-header">
+                            <h3 class="card-title">STEPS</h3>
+                            <p class="project-type">Footwear Web App</p>
+                        </div>
+                        <p class="project-summary">
+                            A web-based e‑commerce application for a footwear store, built with HTML,
+                            CSS, and PHP. Includes a landing page, product pages, and basic cart
+                            functionality, with emphasis on friendly design and smooth browsing.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Multi-page structure: landing, products, cart.</li>
+                            <li>PHP for server-side logic alongside HTML and CSS.</li>
+                            <li>Product display and navigation focused on clarity.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">PHP</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-media">
+                            <div class="project-image-wrap">
+                                <img
+                                    src="images/projects/ciphers-escape.jpg"
+                                    alt="Classical Ciphers Escape Room game preview"
+                                    class="project-image"
+                                    loading="lazy"
+                                />
+                            </div>
+                        </div>
+                        <div class="project-header">
+                            <h3 class="card-title">Classical Ciphers Escape Room</h3>
+                            <p class="project-type">Python Game</p>
+                        </div>
+                        <p class="project-summary">
+                            An educational desktop game built with Python and Tkinter. An escape room
+                            with multiple levels—each level introduces a different classical cipher
+                            challenge such as Caesar, Vigenère, and Playfair, with rising difficulty.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Tkinter UI for level-based puzzle flow.</li>
+                            <li>Classical cryptography concepts turned into gameplay.</li>
+                            <li>Logic-focused puzzles with progressive difficulty.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Tkinter</span>
+                                <span class="tag">Ciphers</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Certifications
+        ========================================== -->
+        <section class="section" aria-labelledby="certifications-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Credentials</p>
+                    <h2 id="certifications-title" class="section-title">Certifications</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <div class="cert-grid">
+                        <article class="card">
+                            <h3 class="card-title">JavaScript Basics</h3>
+                            <p class="body-text">
+                                <strong>University of California, Davis</strong> — offered on Coursera.
+                                Covers JavaScript fundamentals for web development: variables, arrays,
+                                conditions, loops, functions, DOM manipulation, and events. Includes
+                                practical exercises and small projects. Foundation for learning the
+                                MERN stack next.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Contact
+        ========================================== -->
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container section-inner section-split contact-section">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Get in touch</p>
+                    <h2 id="contact-title" class="section-title">Let’s build something</h2>
+                    <p class="section-description">
+                        Interested in Android apps, PHP web projects, or collaborating on learning
+                        full-stack development—reach out by email, phone, or LinkedIn.
+                    </p>
+                </header>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-card card">
+                            <h3 class="card-title">Direct contact</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <span class="contact-label">Email</span>
+                                    <a
+                                        href="mailto:zaidmohamed2004@outlook.com"
+                                        class="contact-value link-inline"
+                                    >
+                                        zaidmohamed2004@outlook.com
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="contact-label">Phone</span>
+                                    <a
+                                        href="tel:+201201120048"
+                                        class="contact-value link-inline"
+                                    >
+                                        0120 112 0048
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a
+                                        href="https://www.linkedin.com/in/zaidmohamed2004"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="contact-value link-inline"
+                                    >
+                                        linkedin.com/in/zaidmohamed2004
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper reveal">
+                        <form class="contact-form card" id="contact-form" novalidate>
+                            <h3 class="card-title">Send a message</h3>
+
+                            <!--
+                              Frontend validation is handled by script.js.
+                              Error messages are rendered into .form-field-error elements.
+                            -->
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="name">Name</label>
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        autocomplete="name"
+                                        placeholder="Your full name"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="name"></p>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="email">Email</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        autocomplete="email"
+                                        placeholder="you@example.com"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="email"></p>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="subject">Subject</label>
+                                    <input
+                                        type="text"
+                                        id="subject"
+                                        name="subject"
+                                        placeholder="What would you like to discuss?"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="subject"></p>
+                                </div>
+
+                                <div class="form-field form-field--full">
+                                    <label for="message">Message</label>
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="4"
+                                        placeholder="Share a bit about your opportunity or project."
+                                        required
+                                    ></textarea>
+                                    <p class="form-field-error" data-error-for="message"></p>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                Send message
+                            </button>
+
+                            <p class="form-status" id="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================
+         Footer
+    ========================================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-text">
+                &copy; <span id="year"></span> Zaid Mohamed Abdelrahman. All rights reserved.
+            </p>
+            <p class="footer-text footer-text--muted">
+                Computer Science student | Kotlin &amp; Android · Web · Python · MERN path
+            </p>
+        </div>
+    </footer>
+
+    <!-- Main script -->
+<script src="script.js"></script>
+</body>
+</html>
